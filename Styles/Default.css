@@ -1,0 +1,20 @@
+.done {
+    color: darkseagreen;
+    text-decoration: line-through solid black 2px;
+}
+
+image {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh; /* Ensures the body fills viewport*/
+    background-color: cornflowerblue;
+}
